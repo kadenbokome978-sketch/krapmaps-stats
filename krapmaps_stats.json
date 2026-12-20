@@ -1,16 +1,16 @@
 {
-  "scraped_at": "2026-12-20T02:53:40.415930",
+  "scraped_at": "2026-12-20T11:24:01.056136",
   "tiktok": {
     "followers": 119,
     "total_likes": 7766,
     "video_count": 39,
-    "scraped_at": "2026-12-20T02:53:41.113328"
+    "scraped_at": "2026-12-20T11:24:01.695569"
   },
   "instagram": null,
   "appstore": {
     "app_id": "6755895866",
     "app_name": "KrapMaps",
     "bundle_id": "com.findkrap.krap",
-    "scraped_at": "2026-12-20T02:53:41.432566"
+    "scraped_at": "2026-12-20T11:24:01.929299"
   }
 }
